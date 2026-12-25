@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastship-hello-world"
+dynamic = ["version"]
+description = "A Python package"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "Mansi Budamagunta", email = "b.mansi12@gmail.com"}]
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["fastship"]
+
+[project.urls]
+Homepage = "https://github.com/mansi-budamagunta/fastship-hello-world"
+Documentation = "https://mansi-budamagunta.github.io/fastship-hello-world/"
+Repository = "https://github.com/mansi-budamagunta/fastship-hello-world"
+Issues = "https://github.com/mansi-budamagunta/fastship-hello-world/issues"
+
+[project.entry-points.fastship]
+fastship_hello_world = "fastship_hello_world._modidx:d"
+
+[tool.fastship]
+lib-path = "fastship_hello_world"
+to-meta = ["export"]
+
+[tool.setuptools.dynamic]
+version = { attr = "fastship_hello_world.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["fastship_hello_world"]
