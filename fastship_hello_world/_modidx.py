@@ -5,6 +5,7 @@ d = { 'settings': { 'branch': 'main',
                 'git_url': 'https://github.com/mansi-budamagunta/fastship-hello-world',
                 'doc_host': 'https://mansi-budamagunta.github.io',
                 'doc_baseurl': '/fastship-hello-world'},
-  'syms': {'fastship_hello_world.core': {'fastship_hello_world.core.hello': ('core.html#hello', 'fastship_hello_world/core.py')}}}
+  'syms': { 'fastship_hello_world.core': { 'fastship_hello_world.core.hello': ('core.html#hello', 'fastship_hello_world/core.py'),
+                                           'fastship_hello_world.core.say_hello': ('core.html#say_hello', 'fastship_hello_world/core.py')}}}
 
 docs = {'Docs': ['fastship_hello_world.core']}
